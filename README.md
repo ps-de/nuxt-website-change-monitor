@@ -172,8 +172,8 @@ Das Script:
 
 1. **Repository klonen**
    ```bash
-   git clone <repository-url>
-   cd website-change-monitor
+   git clone https://github.com/ps-de/nuxt-website-change-monitor
+   cd nuxt-website-change-monitor
    ```
 
 2. **Environment-Variablen konfigurieren**
