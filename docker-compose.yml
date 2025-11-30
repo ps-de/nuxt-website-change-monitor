@@ -1,0 +1,29 @@
+# Docker Compose für Website-Change-Monitor
+# Erstellt mit GitHub Copilot für einfaches Setup mit `docker compose up`
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: website-change-monitor
+    ports:
+      - "3000:3000"
+    environment:
+      # OpenAI API Key aus .env laden
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - NODE_ENV=production
+    volumes:
+      # Daten-Persistenz für gecrawlte Inhalte
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/', (r) => process.exit(r.statusCode === 200 ? 0 : 1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  data:
+    driver: local

@@ -1,0 +1,42 @@
+# Dependencies
+node_modules
+pnpm-lock.yaml
+
+# Build outputs
+.nuxt
+.output
+dist
+
+# Development files
+.env
+.env.*
+!.env.example
+
+# Documentation
+DOKUMENTATION.md
+
+# Git
+.git
+.github
+.gitignore
+
+# IDE
+.vscode
+.idea
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore

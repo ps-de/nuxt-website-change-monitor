@@ -1,0 +1,34 @@
+{
+  "name": "website-change-monitor",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "test:simple": "tsx tests/manual/test-simple.ts",
+    "test:changes": "tsx tests/manual/test-change-detection.ts",
+    "test:llm-failure": "tsx tests/manual/test-llm-failure.ts"
+  },
+  "dependencies": {
+    "nuxt": "^4.2.1",
+    "vue": "^3.5.25",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@nuxt/test-utils": "^3.20.1",
+    "@vue/test-utils": "^2.4.6",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3",
+    "happy-dom": "^20.0.11",
+    "openai": "^6.9.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14",
+    "vue-tsc": "^3.1.5"
+  }
+}
