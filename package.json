@@ -15,7 +15,7 @@
     "test:llm-failure": "tsx tests/manual/test-llm-failure.ts"
   },
   "dependencies": {
-    "nuxt": "^4.2.1",
+    "nuxt": "^4.4.7",
     "vue": "^3.5.25",
     "vue-router": "^4.6.3"
   },
